@@ -1,0 +1,5 @@
+4     oil                  cosmetics       5          300.00
+23    apple                fruit           25         678.00
+23    soap                 cosmetics       23         67.00
+23    milk                 food            34         90.00
+2     3                    4               5          6.00
